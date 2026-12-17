@@ -1,0 +1,44 @@
+.card {
+    width: 300px;
+    height: 250px;
+    background: yellow;
+    margin: 15px;
+    color: white;
+    display: inline-block;
+}
+
+/*Smartphones (600px pra baixo) */
+@media only screen and (max-width: 600px) {
+    .exemplo {
+        background: yellow;
+    }
+}
+
+/*Dispositivos um pouco maiores, mas ainda pequenos (pquenos tablets, 600px pra cima) */
+@media only screen and (min-width: 600px) {
+    .exemplo {
+        background: pink;
+    }
+}
+
+/*Dispositivos medios (tablets deitados, 768px pra cima) */
+@media only screen and (min-width: 768px) {
+    .exemplo {
+        background: yellowgreen;
+    }
+}
+
+/*Dispotivos largos (leptops/descktops, 92px pra cima) */
+@media only screen and (min-width: 992px) {
+    .exemplo {
+        background: orange;
+    }
+}
+
+/*Super largos (telas maiores laptops, descktops e até tvs (1200px pra cima) */
+@media only screen and (min-width: 1200px) {
+    .exemplo {
+        background: greenyellow;
+    }
+}
+
